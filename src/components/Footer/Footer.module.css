@@ -1,0 +1,42 @@
+.footer {
+  background-color: var(--color-bg);
+  padding: 0; /* Отступы задаёт контейнер */
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.5);
+  height: var(--footer-height);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.footer__container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--footer-height);
+  gap: 16px; 
+}
+
+.footer__nav {
+  display: flex;
+  gap: 16px;
+}
+
+.footer__link {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.footer__author {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  margin: 0 16px;
+  white-space: nowrap;
+}
+
+.footer__link:hover,
+.footer__link:focus {
+  color: var(--color-accent);
+}

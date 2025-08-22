@@ -1,0 +1,14 @@
+.header {
+  background-color: var(--color-bg);
+  padding: 16px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  height: var(--header-height);
+}
