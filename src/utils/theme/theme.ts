@@ -39,6 +39,6 @@ export const theme = {
   radius: "8px",
 };
 
-type DefaultTheme = {
+/* type DefaultTheme = {
   [key: string]: string;
-};
+}; */
